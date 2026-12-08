@@ -10,5 +10,5 @@ Je nach Drehwinkel des Sensors ändert sich die Helligkeit einer LED.
 Wenn du den Winkel sehen willst:
 
 - öffne den Seriellen Monitor
-- stelle die Geschwindigkeit auf 9600 ein
-- dort wird der aktuelle Winkel (0 bis 300 Grad) angezeigt
+- stelle die Geschwindigkeit auf 115200 ein
+- dort wird der aktuelle Winkel (0 bis 300 Grad) und die Helligkeit der LED angezeigt
