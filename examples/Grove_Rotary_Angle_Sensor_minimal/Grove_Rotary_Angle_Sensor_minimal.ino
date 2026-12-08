@@ -1,5 +1,6 @@
+// minimal Beispiel um mit dem Drehwinkelsensor die Helligkeit einer LED einzustellen.
+// für eine Anleitung schaue in die readme.md Datei.
 
-// In diesem Beispielcode verstellt der Grove Drehwinkelsensor je nach Drehwinkel die Helligkeit der Grove LED
 /*macro definitions of Rotary angle sensor and LED pin*/
 
 #define ROTARY_ANGLE_SENSOR A0
