@@ -18,7 +18,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Rotary_Angle_Sensor_minimal.ino");
+    Serial.println("Drehwinkelsensor-minimal.ino");
 
     pinMode(sensorPin, INPUT);
     pinMode(ledPin, OUTPUT);
