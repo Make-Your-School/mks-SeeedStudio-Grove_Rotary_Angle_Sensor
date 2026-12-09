@@ -1,5 +1,6 @@
 // minimal Beispiel um mit dem Drehwinkelsensor die Helligkeit einer LED einzustellen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Rotary_Angle_Sensor
 
 // Analog Pin, an dem der Drehwinkelsensor angeschlossen ist
 const int sensorPin = A0;
